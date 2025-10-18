@@ -1,0 +1,5 @@
+{
+  "name": "Adaptive AI Assessment",
+  "description": "An intelligent assessment platform that dynamically adjusts question difficulty based on student performance in real-time, powered by the Gemini API. It provides a personalized testing experience to accurately gauge understanding.",
+  "requestFramePermissions": []
+}
